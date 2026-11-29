@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div>
+        <h1>TO-DO LIST</h1>
+
+        <h3>Create Your To-Do List.</h3>
+        <br>
+
+        <label for="task">Task Title :</label>
+        <input type="text" id="task" placeholder="type the task you want to complete" autofocus autocorrect="on" required>
+        <p id="error1"></p> <br>
+        <br>
+
+        <label for="description">Description :</label>
+        <input type="text" id="description" placeholder="Describe the task (optional)" autocorrect="on"><br> <br>
+         <br>
+        <br>
+
+        <label for="start-date">Start Date :</label>
+        <input type="datetime-local" id="start-date" autocorrect="on" required>
+        <p id="error3"></p><br>
+        <br>
+
+        <label for="end-date">Date of completion :</label>
+        <input type="datetime-local" id="end-date" autocorrect="on" required>
+        <p id="error4"></p> <br>
+
+            <button id="add">
+                <i class="fa-solid fa-plus fa-xl" style="color: white;"></i>
+            </button>
+    </div>
+</body>
+</html>

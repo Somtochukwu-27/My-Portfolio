@@ -1,0 +1,50 @@
+body{
+    background-color: black;
+}
+div{
+    border: 2px dashed white;
+    border-radius: 50px;
+    width: fit-content;
+    height: fit-content;
+    padding: 30px;
+    place-self: center;
+    background-color: black;
+    color: orange;
+    font-size: 20px;
+}
+h1, h3{
+    place-self: center;
+}
+label{
+    margin-right: 20px;
+}
+input{
+    width: 300px;
+    height: 30px;
+    background-color: transparent;
+    color: rgba(249, 206, 125, 0.792);
+    border: 0.5px dashed white;
+}
+input::placeholder{
+    color: rgba(249, 206, 125, 0.792);
+}
+input:focus{
+    outline: dashed;
+}
+i{
+    margin-left: 450px;
+    margin-top: 30px;
+    background-color: orange;
+    padding-block: 20px;
+    padding-inline: 10px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+i:hover{
+    transform: translateY(-8px);
+}
+#add{
+    background-color: transparent;
+    width: fit-content;
+    height: fit-content;
+}

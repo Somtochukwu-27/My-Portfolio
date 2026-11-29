@@ -1,0 +1,41 @@
+div{
+    background-color: black;
+    color: white;
+    width: fit-content;
+    height: fit-content;
+    padding: 40px;
+    border-radius: 10px;
+    border: 2px solid gray;
+    place-self: center;
+    font-size: 30px;
+}
+input{
+    height: 40px;
+    width: 300px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-size: 20px;
+}
+input:focus{
+    outline: none;
+}
+button{
+    height: 40px;
+    width: 100px;
+    font-size: 15px;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+button:hover{
+    box-shadow: 3px 3px 3px white;
+}
+button:active{
+    color: red;
+}
+#result{
+    font-size: 18px;
+}
