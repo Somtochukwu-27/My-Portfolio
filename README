@@ -1,0 +1,41 @@
+# Ofodile John Somtochukwu | `> Dev_and_Defend:_`
+
+Welcome to the official repository for my personal portfolio website! This project showcases my journey in **Cybersecurity** and **Web Development**, highlighting my technical skills, lab write-ups, and web applications.
+
+---
+
+## 🚀 About Me
+I am a tech enthusiast and developer based in Nigeria. Having completed a 6-month intensive Cybersecurity program at **Aptech (Enugu)** with an exam score of **140/150**, I combine foundational defensive security knowledge with clean frontend web development and Python scripting. 
+
+* **Motto:** *Dev & Defend* — Building responsive, modern interfaces while keeping security principles at the core.
+
+---
+
+## 🛠️ Tech Stack & Skills
+* **Frontend:** HTML5, CSS3, JavaScript
+* **Backend & Scripting:** Python
+* **Cybersecurity & Networking:** Network Monitoring, Threat Analysis, Security Audits, Wireshark
+* **Tools & Version Control:** Git, GitHub, VS Code, Command Line / Terminal
+
+---
+
+## 📂 Website Structure
+* **Hero Section:** Introduction, brand identity (`> Dev_and_Defend:_`), and quick navigation.
+* **Featured Projects:** Showcasing web applications, Python automation scripts, and cybersecurity lab documentation.
+* **Technology Stack:** Visual breakdown of my current developer and security toolkit.
+* **About & Tech Journey:** My background, Aptech training milestone, and future goals.
+* **Contact:** Direct communication form, social links, and location embed.
+
+---
+
+## 🎨 Color Palette & Design System
+Built with a **cyber-minimalist** dark theme for high readability and a sleek terminal aesthetic:
+
+---
+
+## ⚙️ How to Run Locally
+If you want to view or test this project on your local machine:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Somtochukwu-27/My-Portfolio.git](https://github.com/Somtochukwu-27/My-Portfolio.git)

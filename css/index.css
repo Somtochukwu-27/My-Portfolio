@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+body{
+    background-color: #0B0F19;
+    color: #F8FAFC;
+}
+
+header{
+    width: 100%;
+    background-color: #1A2125;
+    padding-inline: 50px;
+    position: fixed;
+    display: flex;
+    gap: 550px;
+}
+
+header img{
+    width: 450px;
+    height: 100px;
+}
+
+nav{
+    place-self: center;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #F8FAFC;
+    font-size: 23px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+    animation-duration: 1.5s;
+}
+
+nav a:hover{
+    text-decoration: underline;
+    color: cyan;
+    text-shadow: 3px 3px 3px cyan;
+}
+
+.empty{
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(to right, transparent, white, cyan, cyan, white, transparent);
+}
+main{
+    padding-top: 100px; 
+}
+
+#hero{
+    background-color: #1A2125;
+    display: flex;
+    padding-inline: 50px;
+    padding-top: 70px;
+    padding-bottom: 50px;
+    justify-content: space-between;
+}
+
+#hero img{
+    width: 400px;
+    height: 350px;
+    margin-inline: 100px;
+}
+
+.p1{
+    color: #f1f5f9;
+    font-size: 90px;
+    font-family: cursive;
+    font-weight: bold;
+}
+
+.p2{
+    font-size: 50px;
+    color: cyan;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.p3{
+    margin-top: 100px;
+    margin-left: 50px;
+    font-size: 30px;
+}
